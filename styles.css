@@ -136,7 +136,9 @@ ul.plain li {
 
 .hero-links a {
   display: inline-block;
-  border: 1px solid var(--accent);
+  background: #1a1a1a;
+  color: #ffffff;
+  border: 1px solid #1a1a1a;
   border-radius: 999px;
   padding: 7px 16px;
   text-decoration: none;
@@ -146,7 +148,7 @@ ul.plain li {
 
 .hero-links a:hover,
 .hero-links a:focus {
-  background: var(--accent-soft);
+  background: #333333;
 }
 
 .link-captions {
