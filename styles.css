@@ -193,6 +193,36 @@ ul.plain li {
   font-size: 0.98rem;
 }
 
+
+/* Program record stats */
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 14px;
+}
+
+.stat {
+  background: #1a1a1a;
+  border: 1px solid #1a1a1a;
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+
+.stat .figure {
+  color: #ffffff;
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.stat p {
+  margin: 0;
+  color: #e8e8e8;
+  font-size: 0.98rem;
+}
+
 /* Articles index */
 .article-list {
   list-style: none;
@@ -289,6 +319,10 @@ footer nav a {
   }
 
   .pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
     grid-template-columns: 1fr;
   }
 
